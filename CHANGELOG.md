@@ -14,3 +14,4 @@ Main changes to the AppSheet app, oldest first. AppSheet keeps every saved versi
 10. Simplified the lifecycle to In Progress and Resolved; new complaints start In Progress.
 11. Limited delete to admins, with the complaint's history deleted with it.
 12. Fixed Resolved At being set on new complaints, and changed the reference number to use the highest existing reference so it never repeats.
+13. Testing (T07) found that Reopen failed with "Resolved At is required"; removed the Require setting from Resolved At (app version 1.000164) and retested successfully.
